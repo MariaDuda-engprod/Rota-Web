@@ -1,0 +1,97 @@
+.empresa{
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    background: #f4f4f4;
+  }
+  
+  .empresa-container{
+    max-width: 1000px;
+    background: #646262;
+    padding: 50px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    /* margin-top: -55px; */
+    height: 1000px;
+   
+  }
+  
+  .empresa h1{
+    font-size: 38px;
+    color: #6a0dad;
+    margin-bottom: 10px;
+  }
+  
+  .linha{
+    width: 120px;
+    height: 4px;
+    background: #6a0dad;
+    margin: 15px auto 30px auto;
+    border-radius: 3px;
+  }
+  
+  .intro{
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 25px;
+  }
+  
+  .empresa p{
+    font-size: 18px;
+    line-height: 1.7;
+    color: #f1f1f1;
+    margin-bottom: 15px;
+  }
+  
+  /* AREA DOS CARDS */
+  
+  .valores {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+    padding: 0 10px;
+  }
+  
+  .card2 {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    flex: 1 1 260px;
+    max-width: 320px;
+    min-width: 220px;
+  }
+  
+  .card2:hover {
+    transform: translateY(-8px);
+  }
+  
+  .card2 h2{
+    color: #6a0dad;
+    margin-bottom: 10px;
+    font-size: 22px;
+  }
+  
+  .card2 p{
+    color: #555;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  @media (max-width: 400px) {
+    .valores {
+      gap: 15px;
+      padding: 0 5px;
+    }
+  
+    .card2 {
+      min-width: 100%;
+      max-width: 100%;
+    }
+  }
